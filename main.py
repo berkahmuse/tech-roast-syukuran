@@ -13,7 +13,12 @@ says sorry and learns nothing.
 """
 import os
 
-LINE = "The AI apologised for its mistake, then made it again \u2014 with citations this time."
+# The line is built in two beats: the setup (the apology loop) and the
+# twist (the hallucinated citations that dress the repeat up as truth).
+# Splitting them keeps the joke's turn visible in the code.
+SETUP = "The AI apologised for its mistake, then made it again"
+TWIST = " \u2014 with citations this time."
+LINE = SETUP + TWIST
 
 MAX_LINE_CHARS = 160
 
